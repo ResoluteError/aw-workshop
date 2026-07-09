@@ -63,6 +63,13 @@ steps:
 # GitHub egress is needed for the gh calls above.
 network: defaults
 
+# Minimal tool surface: the agent only reads the pre-fetched JSON and creates an
+# issue via safe-outputs — no shell or GitHub API needed. (The gh/jq prefetch runs
+# as a workflow step, not an agent tool, so this does not affect it.)
+tools:
+  bash: []       # no shell
+  github: false  # no GitHub API
+
 # Only visible action: create the digest issue.
 safe-outputs:
   create-issue:

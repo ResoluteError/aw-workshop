@@ -19,6 +19,12 @@ permissions:
 
 network: defaults
 
+# Minimal tool surface: the agent classifies from the sanitized issue text and
+# writes only via safe-outputs — no shell or GitHub API needed.
+tools:
+  bash: []       # no shell
+  github: false  # no GitHub API
+
 safe-outputs:
   add-labels:
     allowed: [bug, enhancement, question, documentation]  # exactly one of these
