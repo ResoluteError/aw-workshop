@@ -2,6 +2,9 @@
 emoji: 📰
 description: Post a daily digest issue summarizing open issues and PRs, grouped by label.
 
+# AI engine: Anthropic's Claude. Requires repo secret ANTHROPIC_API_KEY.
+engine: claude
+
 # Trigger: every weekday morning (plus a manual button for testing).
 on:
   schedule:
